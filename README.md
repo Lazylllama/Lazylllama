@@ -1,9 +1,9 @@
 ### 👷 The latest repos i've pushed to
 
-- [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(today)**
+- [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(1 day ago)**
 - [`assemble`](https://github.com/Lazylllama/assemble) - _"Assemble your LAN"_ **(1 week ago)**
 - [`stardance`](https://github.com/hackclub/stardance) - _"The largest high school STEM event of the summer!"_ **(2 weeks ago)**
-- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(2 weeks ago)**
+- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(3 weeks ago)**
 - [`MochiGame`](https://github.com/Lazylllama/MochiGame) - _""_ **(1 month ago)**
 - [`horus`](https://github.com/hackclub/horus) - _"Horus centralizes your Hack Club support channels and gives you a unified view of your support operations, all with blazing speeds."_ **(2 months ago)**
 - [`third-space-reminder`](https://github.com/Lazylllama/third-space-reminder) - _""_ **(2 months ago)**
@@ -19,16 +19,15 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-Unity3D Asset   2h 28m 0s    █████████░░░░░░░░░░░░░░░░  35.46%
-C#              2h 10m 23s   ████████░░░░░░░░░░░░░░░░░  31.24%
-Lapse           1h 48m 57s   ███████░░░░░░░░░░░░░░░░░░  26.11%
-unity           30m 0s       ██░░░░░░░░░░░░░░░░░░░░░░░  7.19%
+Unity3D Asset   2h 28m 0s    ████████████░░░░░░░░░░░░░  47.99%
+C#              2h 10m 23s   ███████████░░░░░░░░░░░░░░  42.28%
+unity           30m 0s       ███░░░░░░░░░░░░░░░░░░░░░░  9.73%
 
 💼 Projects:
-TaiyakiGame     4h 50m 47s   ████████████████████░░░░░  77.73%
-SaveAndLoad     1h 23m 18s   ██████░░░░░░░░░░░░░░░░░░░  22.27%
+TaiyakiGame     2h 59m 50s   ██████████████████░░░░░░░  68.34%
+SaveAndLoad     1h 23m 18s   ████████░░░░░░░░░░░░░░░░░  31.66%
 
-Total: 6 hrs 16 mins
+Total: 4 hrs 25 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
