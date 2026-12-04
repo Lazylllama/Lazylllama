@@ -19,18 +19,18 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-Unity3D Asset         5h 44m 0s    █████████████░░░░░░░░░░░░  50.16%
-C#                    2h 59m 18s   ███████░░░░░░░░░░░░░░░░░░  26.14%
-unity                 2h 4m 0s     █████░░░░░░░░░░░░░░░░░░░░  18.08%
-Lapse                 15m 4s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.20%
-XML                   13m 30s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.97%
+Unity3D Asset         5h 44m 0s   █████████████░░░░░░░░░░░░  50.01%
+C#                    3h 1m 18s   ███████░░░░░░░░░░░░░░░░░░  26.36%
+unity                 2h 4m 0s    █████░░░░░░░░░░░░░░░░░░░░  18.03%
+Lapse                 15m 4s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.19%
+XML                   13m 30s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.96%
 
 💼 Projects:
-TaiyakiGame           7h 7m 17s    █████████████████████████  97.72%
-swedbank-wrapped-26   5m 52s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.34%
-packsonpacks-v2       4m 5s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.93%
+TaiyakiGame           7h 7m 17s   █████████████████████████  97.72%
+swedbank-wrapped-26   5m 52s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.34%
+packsonpacks-v2       4m 5s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.93%
 
-Total: 7 hrs 21 mins
+Total: 7 hrs 23 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
