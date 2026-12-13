@@ -1,10 +1,10 @@
 ### 👷 The latest repos i've pushed to
 
-- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(today)**
-- [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(5 days ago)**
-- [`Skol-bot`](https://github.com/Aglomation/Skol-bot) - _""_ **(6 days ago)**
+- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(1 day ago)**
+- [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(6 days ago)**
+- [`Skol-bot`](https://github.com/Aglomation/Skol-bot) - _""_ **(1 week ago)**
 - [`assemble`](https://github.com/Lazylllama/assemble) - _"Assemble your LAN"_ **(3 weeks ago)**
-- [`stardance`](https://github.com/hackclub/stardance) - _"The largest high school STEM event of the summer!"_ **(3 weeks ago)**
+- [`stardance`](https://github.com/hackclub/stardance) - _"The largest high school STEM event of the summer!"_ **(4 weeks ago)**
 - [`MochiGame`](https://github.com/Lazylllama/MochiGame) - _""_ **(1 month ago)**
 - [`horus`](https://github.com/hackclub/horus) - _"Horus centralizes your Hack Club support channels and gives you a unified view of your support operations, all with blazing speeds."_ **(2 months ago)**
 - [`third-space-reminder`](https://github.com/Lazylllama/third-space-reminder) - _""_ **(2 months ago)**
@@ -19,18 +19,18 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-Unity3D Asset         3h 52m 0s    ██████████░░░░░░░░░░░░░░░  37.19%
-C#                    2h 50m 26s   ███████░░░░░░░░░░░░░░░░░░  27.32%
-unity                 2h 30m 0s    ███████░░░░░░░░░░░░░░░░░░  24.05%
-Lapse                 27m 7s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.35%
-TypeScript            12m 47s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.05%
+Unity3D Asset         3h 52m 0s    ██████████░░░░░░░░░░░░░░░  36.95%
+C#                    2h 54m 26s   ███████░░░░░░░░░░░░░░░░░░  27.78%
+unity                 2h 30m 0s    ██████░░░░░░░░░░░░░░░░░░░  23.89%
+Lapse                 27m 7s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.32%
+TypeScript            12m 47s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.04%
 
 💼 Projects:
-Tanuki Game Taiyaki   5h 0m 5s     ██████████████████████░░░  84.14%
-packsonpacks-v2       34m 18s      ███░░░░░░░░░░░░░░░░░░░░░░  9.62%
-TaiyakiGame           22m 16s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.24%
+Tanuki Game Taiyaki   5h 4m 5s     ██████████████████████░░░  84.32%
+packsonpacks-v2       34m 18s      ███░░░░░░░░░░░░░░░░░░░░░░  9.51%
+TaiyakiGame           22m 16s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.17%
 
-Total: 6 hrs 0 mins
+Total: 6 hrs 4 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
