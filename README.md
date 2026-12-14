@@ -1,7 +1,7 @@
 ### 👷 The latest repos i've pushed to
 
-- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(1 day ago)**
-- [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(6 days ago)**
+- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(today)**
+- [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(1 week ago)**
 - [`Skol-bot`](https://github.com/Aglomation/Skol-bot) - _""_ **(1 week ago)**
 - [`assemble`](https://github.com/Lazylllama/assemble) - _"Assemble your LAN"_ **(3 weeks ago)**
 - [`stardance`](https://github.com/hackclub/stardance) - _"The largest high school STEM event of the summer!"_ **(4 weeks ago)**
@@ -19,18 +19,18 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-Unity3D Asset         3h 52m 0s    ██████████░░░░░░░░░░░░░░░  36.95%
-C#                    2h 54m 26s   ███████░░░░░░░░░░░░░░░░░░  27.78%
-unity                 2h 30m 0s    ██████░░░░░░░░░░░░░░░░░░░  23.89%
-Lapse                 27m 7s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.32%
-TypeScript            12m 47s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.04%
+Unity3D Asset         2h 50m 0s    █████████░░░░░░░░░░░░░░░░  35.26%
+C#                    2h 12m 46s   ███████░░░░░░░░░░░░░░░░░░  27.54%
+unity                 1h 48m 0s    ██████░░░░░░░░░░░░░░░░░░░  22.40%
+Lapse                 27m 7s       ██░░░░░░░░░░░░░░░░░░░░░░░  5.62%
+TypeScript            12m 47s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.65%
 
 💼 Projects:
-Tanuki Game Taiyaki   5h 4m 5s     ██████████████████████░░░  84.32%
-packsonpacks-v2       34m 18s      ███░░░░░░░░░░░░░░░░░░░░░░  9.51%
-TaiyakiGame           22m 16s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.17%
+Tanuki Game Taiyaki   3h 50m 4s    █████████████████████░░░░  80.27%
+packsonpacks-v2       34m 18s      ███░░░░░░░░░░░░░░░░░░░░░░  11.97%
+TaiyakiGame           22m 16s      ██░░░░░░░░░░░░░░░░░░░░░░░  7.77%
 
-Total: 6 hrs 4 mins
+Total: 4 hrs 52 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
