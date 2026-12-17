@@ -19,17 +19,17 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-C#                    4h 54m 44s   ██████████░░░░░░░░░░░░░░░  37.65%
-Unity3D Asset         4h 50m 0s    ██████████░░░░░░░░░░░░░░░  37.05%
-unity                 3h 14m 0s    ███████░░░░░░░░░░░░░░░░░░  24.78%
-Ignore List           2m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.26%
-XML                   2m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.26%
+Unity3D Asset         5h 4m 0s     ██████████░░░░░░░░░░░░░░░  37.76%
+C#                    4h 56m 56s   ██████████░░░░░░░░░░░░░░░  36.89%
+unity                 3h 20m 0s    ███████░░░░░░░░░░░░░░░░░░  24.84%
+Ignore List           2m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.25%
+XML                   2m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.25%
 
 💼 Projects:
-Tanuki Game Taiyaki   5h 42m 12s   █████████████████████░░░░  82.82%
-WanderingGame         1h 10m 58s   █████░░░░░░░░░░░░░░░░░░░░  17.18%
+Tanuki Game Taiyaki   5h 56m 29s   █████████████████████░░░░  83.40%
+WanderingGame         1h 10m 58s   █████░░░░░░░░░░░░░░░░░░░░  16.60%
 
-Total: 6 hrs 57 mins
+Total: 7 hrs 11 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
