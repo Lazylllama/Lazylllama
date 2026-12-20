@@ -1,8 +1,8 @@
 ### 👷 The latest repos i've pushed to
 
-- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(2 days ago)**
+- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(3 days ago)**
 - [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(1 week ago)**
-- [`Skol-bot`](https://github.com/Aglomation/Skol-bot) - _""_ **(1 week ago)**
+- [`Skol-bot`](https://github.com/Aglomation/Skol-bot) - _""_ **(2 weeks ago)**
 - [`assemble`](https://github.com/Lazylllama/assemble) - _"Assemble your LAN"_ **(4 weeks ago)**
 - [`stardance`](https://github.com/hackclub/stardance) - _"The largest high school STEM event of the summer!"_ **(1 month ago)**
 - [`MochiGame`](https://github.com/Lazylllama/MochiGame) - _""_ **(2 months ago)**
@@ -19,17 +19,17 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-Unity3D Asset         8h 2m 8s     ███████████░░░░░░░░░░░░░░  40.34%
-C#                    7h 20m 56s   ██████████░░░░░░░░░░░░░░░  36.89%
-unity                 4h 24m 0s    ██████░░░░░░░░░░░░░░░░░░░  22.09%
-UXML                  2m 4s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.17%
-Ignore List           2m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.17%
+Unity3D Asset         7h 28m 8s    ███████████░░░░░░░░░░░░░░  40.37%
+C#                    6h 55m 45s   ██████████░░░░░░░░░░░░░░░  37.46%
+unity                 4h 0m 0s     ██████░░░░░░░░░░░░░░░░░░░  21.62%
+UXML                  2m 4s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.19%
+Ignore List           2m 0s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.18%
 
 💼 Projects:
-Tanuki Game Taiyaki   10h 15m 5s   ███████████████████████░░  89.66%
-WanderingGame         1h 10m 58s   ███░░░░░░░░░░░░░░░░░░░░░░  10.34%
+Tanuki Game Taiyaki   9h 30m 2s    ███████████████████████░░  88.93%
+WanderingGame         1h 10m 58s   ███░░░░░░░░░░░░░░░░░░░░░░  11.07%
 
-Total: 11 hrs 30 mins
+Total: 10 hrs 44 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
