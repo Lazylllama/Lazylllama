@@ -19,17 +19,17 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-C#                    5h 21m 41s   ██████████░░░░░░░░░░░░░░░  37.10%
-Unity3D Asset         5h 10m 8s    █████████░░░░░░░░░░░░░░░░  35.77%
-unity                 2h 56m 0s    ██████░░░░░░░░░░░░░░░░░░░  20.30%
-Shell                 20m 48s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.40%
-Lapse                 19m 54s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.30%
+Unity3D Asset         5h 50m 8s    ██████████░░░░░░░░░░░░░░░  37.26%
+C#                    5h 38m 15s   █████████░░░░░░░░░░░░░░░░  36.00%
+unity                 3h 12m 0s    ██████░░░░░░░░░░░░░░░░░░░  20.43%
+Shell                 20m 48s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.21%
+Lapse                 19m 54s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.12%
 
 💼 Projects:
-Tanuki Game Taiyaki   8h 41m 45s   ████████████████████████░  95.61%
-alfie-v2              23m 56s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.39%
+Tanuki Game Taiyaki   9h 34m 39s   ████████████████████████░  96.00%
+alfie-v2              23m 56s      █░░░░░░░░░░░░░░░░░░░░░░░░  4.00%
 
-Total: 9 hrs 7 mins
+Total: 10 hrs 0 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
