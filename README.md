@@ -1,6 +1,6 @@
 ### 👷 The latest repos i've pushed to
 
-- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(1 day ago)**
+- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(today)**
 - [`stardance`](https://github.com/hackclub/stardance) - _"The largest high school STEM event of the summer!"_ **(3 days ago)**
 - [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(3 weeks ago)**
 - [`Skol-bot`](https://github.com/Aglomation/Skol-bot) - _""_ **(3 weeks ago)**
@@ -19,17 +19,17 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-C#                    4h 36m 7s    ██████████░░░░░░░░░░░░░░░  36.95%
-Unity3D Asset         3h 57m 54s   ████████░░░░░░░░░░░░░░░░░  31.84%
-unity                 2h 20m 0s    █████░░░░░░░░░░░░░░░░░░░░  18.74%
-Lapse                 57m 52s      ██░░░░░░░░░░░░░░░░░░░░░░░  7.74%
-Shell                 20m 48s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.78%
+C#                    5h 40m 59s    █████████░░░░░░░░░░░░░░░░  35.59%
+Unity3D Asset         5h 11m 26s    █████████░░░░░░░░░░░░░░░░  32.51%
+unity                 3h 0m 0s      █████░░░░░░░░░░░░░░░░░░░░  18.79%
+Lapse                 1h 26m 22s    ███░░░░░░░░░░░░░░░░░░░░░░  9.01%
+Shell                 20m 48s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.17%
 
 💼 Projects:
-Tanuki Game Taiyaki   8h 12m 6s    ████████████████████████░  95.36%
-alfie-v2              23m 56s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.64%
+Tanuki Game Taiyaki   10h 10m 58s   █████████████████████████  96.23%
+alfie-v2              23m 56s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.77%
 
-Total: 8 hrs 38 mins
+Total: 10 hrs 36 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
