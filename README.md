@@ -1,8 +1,8 @@
 ### 👷 The latest repos i've pushed to
 
-- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(today)**
-- [`lazyllama.xyz`](https://github.com/Lazylllama/lazyllama.xyz) - _"My new portfolio. lazylllama.github.io has to retire 🫡"_ **(2 days ago)**
-- [`stardance`](https://github.com/hackclub/stardance) - _"The largest high school STEM event of the summer!"_ **(5 days ago)**
+- [`TanukiGame`](https://github.com/Lazylllama/TanukiGame) - _"game with tanuki"_ **(1 day ago)**
+- [`lazyllama.xyz`](https://github.com/Lazylllama/lazyllama.xyz) - _"My new portfolio. lazylllama.github.io has to retire 🫡"_ **(3 days ago)**
+- [`stardance`](https://github.com/hackclub/stardance) - _"The largest high school STEM event of the summer!"_ **(6 days ago)**
 - [`TaiyakiGame`](https://github.com/Lazylllama/TaiyakiGame) - _"make taiyaki in game yeah"_ **(3 weeks ago)**
 - [`Skol-bot`](https://github.com/Aglomation/Skol-bot) - _""_ **(3 weeks ago)**
 - [`assemble`](https://github.com/Lazylllama/assemble) - _"Assemble your LAN"_ **(1 month ago)**
@@ -19,16 +19,17 @@
 ### 🕰️ My [_`hackatime`_](https://hackatime.hackclub.com) statistics from the past week
 ```text
 💾 Languages:
-Unity3D Asset         7h 31m 36s    ██████████░░░░░░░░░░░░░░░  36.65%
-C#                    7h 10m 3s     █████████░░░░░░░░░░░░░░░░  34.90%
-unity                 4h 6m 0s      █████░░░░░░░░░░░░░░░░░░░░  19.97%
-Lapse                 1h 26m 22s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.01%
-XML                   8m 1s         █░░░░░░░░░░░░░░░░░░░░░░░░  0.65%
+Unity3D Asset         8h 19m 36s    ██████████░░░░░░░░░░░░░░░  38.45%
+C#                    7h 4m 4s      █████████░░░░░░░░░░░░░░░░  32.63%
+unity                 4h 28m 0s     ██████░░░░░░░░░░░░░░░░░░░  20.62%
+Lapse                 1h 26m 22s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.65%
+XML                   8m 1s         █░░░░░░░░░░░░░░░░░░░░░░░░  0.62%
 
 💼 Projects:
-Tanuki Game Taiyaki   13h 20m 19s   █████████████████████████  100.00%
+Tanuki Game Taiyaki   13h 41m 22s   █████████████████████████  99.60%
+alfie-v2              3m 20s        █░░░░░░░░░░░░░░░░░░░░░░░░  0.40%
 
-Total: 13 hrs 22 mins
+Total: 13 hrs 46 mins
 ```
 
 ## [AniList](https://anilist.co/user/lazyllamaa/) Stats
